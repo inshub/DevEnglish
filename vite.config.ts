@@ -5,6 +5,9 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  // GitHub Pages 部署配置
+  // 使用自定义域名时设置为 '/'，如果使用默认域名则设置为 '/DevEnglish/'
+  base: mode === "production" ? "/" : "/",
   server: {
     host: "::",
     port: 8080,
